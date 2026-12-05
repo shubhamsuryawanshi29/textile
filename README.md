@@ -6,11 +6,11 @@
 
 ### Technical Features
 
-#### 1. Yarn Count & Linear Density Analyzer
+#### 1. Yarn Count
 This module determines the fineness or thickness of yarn across both indirect and direct numbering systems. It takes exact length and weight measurements in various units (meters, yards, inches, cm, grams, ounces, lbs) and computes:
 * **English Count (Ne):** The indirect system standard, showing how many 840-yard hanks weigh one pound.
 * **Tex System:** The direct system standard (grams per 1,000 meters).
-* **Supplementary Counts:** Automatically derives Metric Nm, Decitex (dtex), and Denier
+* **Supplementary Counts:** Automatically derives Metric Nm, Decitex (dtex), and Denier.
   
 #### 2. Fabric GSM Engine & Structural Categorization
 Calculates the exact weight of the fabric in grams per square meter (GSM).
